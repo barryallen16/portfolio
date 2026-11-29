@@ -124,15 +124,31 @@ const PROJECTS = {
     title: "Clerk",
     status: "OSS",
     notes: [
-      "I built a local FastAPI HR agent that queries 27 ChromaDB entries (6 CSV policies + 21 handbook chunks) before calling typed SQLite leave tools on offline lfm3-1.7b via LM Studio or Ollama.",
-      "It forces policy lookup before answering, checks YYYY-MM-DD dates across turns, keeps 20-message SQLite sessions, and blocks mismatched X-Employee-ID callers with a 403.",
+      "I built a local FastAPI HR agent that queries 27 ChromaDB entries (6 CSV policies and 21 handbook chunks) before calling typed SQLite leave tools on offline lfm3-1.7b via LM Studio or Ollama.",
+      "I added a LangGraph StateGraph workflow and an MCP stdio server sharing one intent and date guard (+13.78 ms mean overhead, 214.64 ms raw vs 235.29 ms LangGraph p50 across 25 runs, 0 extra tokens). Mismatched X-Employee-ID callers get a 403.",
     ],
     receipts: [
       "10/10 policy retrieval, 12/14 tool selection, and 13/14 answer accuracy on a 14-case eval harness.",
-      "19-test pytest suite running in GitHub Actions CI.",
+      "23 passing pytest tests, ruff, mypy, and GitHub Actions CI.",
     ],
-    stack: "Python · FastAPI · ChromaDB · SQLite · lfm3-1.7b",
+    stack: "Python · FastAPI · LangGraph · MCP · ChromaDB · SQLite · lfm3-1.7b",
     extraLinks: [],
+  },
+  badpenny: {
+    title: "Badpenny",
+    status: "Live",
+    notes: [
+      "Serving a 60-config DBSCAN sweep over 1.48M BankSim transactions (0.8290 AUC, 0.6732 F1 vs 0.1064 for HDBSCAN) originally broke on single-row fit_predict and required a GPU cuML pickle.",
+      "I extracted 461,084 core points across 41 features and 1,492 cluster mappings from the 81.2 MB cuML pickle into a 7.94 MB CPU bundle served by FastAPI and scipy.spatial.cKDTree. Unseen inputs past eps=0.75 route to manual review instead of passing as legit, and the Azure Container Apps API feeds Prometheus /metrics and a Next.js workbench on GitHub Pages.",
+    ],
+    receipts: [
+      "1.774 ms median latency (2.285 ms p95, 546.0 req/s) across 200 sequential FastAPI TestClient requests.",
+      "38 passing pytest tests, ruff, mypy, and GitHub Actions GHCR builds.",
+    ],
+    stack: "Python · FastAPI · scikit-learn · SciPy · Next.js · TypeScript · Azure Container Apps · Docker",
+    extraLinks: [
+      { label: "Workbench", href: "https://barryallen16.github.io/badpenny/" },
+    ],
   },
 };
 
@@ -199,7 +215,7 @@ function setupFiltering() {
     if (showMoreBtn) {
       const hasHiddenExtras = category === "all" && extraCards.length > 0;
       showMoreBtn.classList.toggle("hidden", !hasHiddenExtras);
-      if (moreLabel) moreLabel.textContent = expanded ? "Show featured only" : "View all 9 projects";
+      if (moreLabel) moreLabel.textContent = expanded ? "Show featured only" : "View all 10 projects";
       showMoreBtn.setAttribute("aria-expanded", String(expanded));
     }
 

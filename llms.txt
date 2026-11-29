@@ -3,7 +3,7 @@
 > Portfolio of Jayadithya R, a 2026 B.Tech AI and Data Science graduate in Chennai, India looking for full-time AI/ML systems, local inference, or compiler engineering roles (remote or relocation). Ships working AI systems across the stack: Rust BPE tokenizers, Nova MLIR compiler passes, LoRA fine-tunes, sub-15ms SAST triage, offline Android voice AI, and local RAG agents backed by eval harnesses.
 
 - Site: [jayadithya.is-a.dev](https://jayadithya.is-a.dev/)
-- Updated: 2026-11-27
+- Updated: 2026-11-29
 
 ## Contact & profiles
 
@@ -28,7 +28,8 @@
 - [Kaggle Runner](https://github.com/barryallen16/kaggle-automation): Dockerized FastAPI control plane on AWS EC2 sharding GPU/TPU sweeps across 500+ production runs with 11h Telegram alerts, temp-disk ZIP streaming, and 154 pytest unit tests.
 - [Txt](https://github.com/barryallen16/txt): Data-free Android SMS transfer protocol packing 1.2-2.8 KB photos, QR codes, GPS locations, and raw UPI links into GSM-7 base36/base64/CRC32 frames with native Kotlin `ContentObserver` (400ms debounce) and 93 bun tests ([PWA](https://txt.runs-on.dev/), [Releases](https://github.com/barryallen16/txt/releases)).
 - [Resume Skill](https://github.com/barryallen16/resume-builder-skill): Deterministic 2-step resume compiler agent skill (`python-docx` + headless LibreOffice PDF) with TOON v4.4 serialization (25-65% token savings), fail-closed 1-page gate, and 73 unittest tests.
-- [Clerk](https://github.com/barryallen16/clerk): Local-first FastAPI HR agent querying 27 ChromaDB chunks and booking leave in SQLite via typed JSON schemas on offline `lfm3-1.7b` (10/10 retrieval, 12/14 tool selection, 13/14 answer accuracy, 19 pytest CI tests).
+- [Clerk](https://github.com/barryallen16/clerk): Local-first FastAPI HR agent querying 27 ChromaDB chunks and booking leave in SQLite via LangGraph StateGraph and an MCP stdio server (+13.78 ms mean orchestration overhead across 25 runs, 0 extra tokens) on offline `lfm3-1.7b` (10/10 retrieval, 12/14 tool selection, 13/14 answer accuracy, 23 pytest CI tests).
+- [Badpenny](https://github.com/barryallen16/badpenny): Unsupervised DBSCAN fraud detection on 1.48M BankSim transactions (0.8290 AUC, 0.6732 F1 across 5-fold CV), exported from an 81.2 MB cuML pickle to a 7.94 MB CPU bundle served on Azure Container Apps via FastAPI + `cKDTree` (1.774 ms p50, 546.0 req/s) with a Next.js workbench and 38 pytest CI tests ([Workbench](https://barryallen16.github.io/badpenny/)).
 
 ## Publications & education
 

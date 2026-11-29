@@ -289,13 +289,13 @@
           <h2 class="text-lg font-semibold tracking-[-0.02em] text-white">Projects</h2>
           <div class="flex flex-wrap gap-1.5" id="filter-buttons" role="group" aria-label="Filter projects by domain">
             <button data-filter="all" aria-pressed="true" class="filter-btn is-active px-3 py-1 rounded-md border border-[#fd91cc]/60 bg-zinc-900 text-xs font-medium text-white active:translate-y-px min-h-[44px] cursor-pointer">
-              All <span class="font-mono text-zinc-400">(9)</span>
+              All <span class="font-mono text-zinc-400">(10)</span>
             </button>
             <button data-filter="ai" aria-pressed="false" class="filter-btn px-3 py-1 rounded-md border border-white/[0.08] bg-transparent text-xs font-medium text-zinc-300 hover:text-white active:translate-y-px min-h-[44px] cursor-pointer">
-              AI/ML <span class="font-mono text-zinc-400">(8)</span>
+              AI/ML <span class="font-mono text-zinc-400">(9)</span>
             </button>
             <button data-filter="systems" aria-pressed="false" class="filter-btn px-3 py-1 rounded-md border border-white/[0.08] bg-transparent text-xs font-medium text-zinc-300 hover:text-white active:translate-y-px min-h-[44px] cursor-pointer">
-              Systems <span class="font-mono text-zinc-400">(5)</span>
+              Systems <span class="font-mono text-zinc-400">(6)</span>
             </button>
             <button data-filter="apps,agents" aria-pressed="false" class="filter-btn px-3 py-1 rounded-md border border-white/[0.08] bg-transparent text-xs font-medium text-zinc-300 hover:text-white active:translate-y-px min-h-[44px] cursor-pointer">
               Apps &amp; agents <span class="font-mono text-zinc-400">(5)</span>
@@ -455,8 +455,86 @@
             <div id="notes-d1-triage" data-project-notes="d1-triage" hidden class="mt-3 pt-3.5 border-t border-white/[0.06] space-y-2.5 text-sm text-zinc-400 leading-relaxed"></div>
           </article>
 
-          <!-- 4. mono -->
-          <article class="project-card px-4 sm:px-6 py-4 sm:py-5 hover:bg-zinc-950/50 transition-colors" data-categories="ai,apps" data-project="mono">
+          <!-- 4. Badpenny -->
+          <article class="project-card px-4 sm:px-6 py-4 sm:py-5 hover:bg-zinc-950/50 transition-colors" data-categories="ai,systems" data-project="badpenny">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-8 h-8 rounded-lg border border-white/[0.1] bg-zinc-900 grid place-items-center shrink-0 overflow-hidden">
+                  <img src="./images/badpenny-logo.svg" loading="lazy" alt="" width="20" height="20" class="w-5 h-5 object-contain" />
+                </div>
+                <div class="flex items-center gap-2">
+                  <h3 class="text-base font-medium tracking-[-0.01em] text-white">Badpenny</h3>
+                  <span class="font-mono text-xs text-[#fd91cc]">Live</span>
+                </div>
+              </div>
+              <div class="text-left sm:text-right font-mono text-xs tabular-nums">
+                <span class="text-zinc-200">0.8290 AUC</span>
+                <span class="text-zinc-400"> &middot; 1.774 ms p50</span>
+              </div>
+            </div>
+            <p class="mt-2 text-sm text-zinc-400 leading-relaxed max-w-prose">
+              Unsupervised DBSCAN fraud detection on 1.48M BankSim transactions (60-config, 5-fold CV), exported from an 81.2 MB cuML pickle to a 7.94 MB CPU bundle on Azure Container Apps with a Next.js workbench.
+            </p>
+            <img src="./images/badpenny-demo.webp" loading="lazy" decoding="async" width="1200" height="675" class="project-media" alt="Badpenny fraud detection workbench showing 41-feature BankSim preprocessing, DBSCAN core-point scoring, and synthetic fraud presets" />
+            <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-4 text-xs text-zinc-400">
+                <a href="https://barryallen16.github.io/badpenny/" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 text-zinc-200 hover:text-white min-h-[44px]">
+                  <span>Workbench</span>
+                  <svg class="w-4 h-4 px-icon text-[#fd91cc]" aria-hidden="true"><use href="#px-ext"></use></svg>
+                </a>
+                <a href="https://github.com/barryallen16/badpenny" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 hover:text-white min-h-[44px]">
+                  <span>Source</span>
+                  <svg class="w-4 h-4 px-icon text-zinc-400 group-hover:text-[#fd91cc] transition-colors" aria-hidden="true"><use href="#px-ext"></use></svg>
+                </a>
+              </div>
+              <button type="button" data-toggle-project="badpenny" aria-expanded="false" aria-controls="notes-badpenny" class="group inline-flex items-center gap-1.5 text-xs font-mono text-zinc-300 hover:text-[#fd91cc] px-2 py-1 min-h-[44px] cursor-pointer">
+                <span>Notes</span>
+                <svg class="w-4 h-4 px-icon text-zinc-400 group-hover:text-[#fd91cc] transition-transform duration-150" data-chevron aria-hidden="true"><use href="#px-chevron-down"></use></svg>
+              </button>
+            </div>
+            <div id="notes-badpenny" data-project-notes="badpenny" hidden class="mt-3 pt-3.5 border-t border-white/[0.06] space-y-2.5 text-sm text-zinc-400 leading-relaxed"></div>
+          </article>
+
+          <!-- 5. Clerk -->
+          <article class="project-card px-4 sm:px-6 py-4 sm:py-5 hover:bg-zinc-950/50 transition-colors" data-categories="ai,agents" data-project="hr-rag-agent">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-8 h-8 rounded-lg border border-white/[0.1] bg-zinc-900 grid place-items-center shrink-0 overflow-hidden">
+                  <img src="./images/hr-rag-logo.svg" loading="lazy" alt="" width="20" height="20" class="w-5 h-5 object-contain" />
+                </div>
+                <div class="flex items-center gap-2">
+                  <h3 class="text-base font-medium tracking-[-0.01em] text-white">Clerk</h3>
+                  <span class="font-mono text-xs text-zinc-400">OSS</span>
+                </div>
+              </div>
+              <div class="text-left sm:text-right font-mono text-xs tabular-nums">
+                <span class="text-zinc-200">10/10 retrieval</span>
+                <span class="text-zinc-400"> &middot; 13/14 accuracy</span>
+              </div>
+            </div>
+            <p class="mt-2 text-sm text-zinc-400 leading-relaxed max-w-prose">
+              Local HR agent searching 27 ChromaDB chunks and booking SQLite leave through a LangGraph StateGraph and MCP stdio server on offline lfm3-1.7b, with 23 pytest tests.
+            </p>
+            <video autoplay loop muted playsinline preload="metadata" poster="./images/clerk-demo.webp" width="1000" height="514" class="project-media" aria-hidden="true">
+              <source src="./images/clerk-demo.mp4" type="video/mp4" />
+            </video>
+            <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-4 text-xs text-zinc-400">
+                <a href="https://github.com/barryallen16/clerk" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 hover:text-white min-h-[44px]">
+                  <span>Source</span>
+                  <svg class="w-4 h-4 px-icon text-zinc-400 group-hover:text-[#fd91cc] transition-colors" aria-hidden="true"><use href="#px-ext"></use></svg>
+                </a>
+              </div>
+              <button type="button" data-toggle-project="hr-rag-agent" aria-expanded="false" aria-controls="notes-hr-rag-agent" class="group inline-flex items-center gap-1.5 text-xs font-mono text-zinc-300 hover:text-[#fd91cc] px-2 py-1 min-h-[44px] cursor-pointer">
+                <span>Notes</span>
+                <svg class="w-4 h-4 px-icon text-zinc-400 group-hover:text-[#fd91cc] transition-transform duration-150" data-chevron aria-hidden="true"><use href="#px-chevron-down"></use></svg>
+              </button>
+            </div>
+            <div id="notes-hr-rag-agent" data-project-notes="hr-rag-agent" hidden class="mt-3 pt-3.5 border-t border-white/[0.06] space-y-2.5 text-sm text-zinc-400 leading-relaxed"></div>
+          </article>
+
+          <!-- 6. mono -->
+          <article class="project-card px-4 sm:px-6 py-4 sm:py-5 hover:bg-zinc-950/50 transition-colors" data-categories="ai,apps" data-project="mono" data-extra="true">
             <div class="project-head flex flex-wrap items-start justify-between gap-3">
               <div class="flex items-center gap-3 min-w-0">
                 <div class="w-8 h-8 rounded-lg border border-white/[0.1] bg-zinc-900 grid place-items-center shrink-0 overflow-hidden">
@@ -511,8 +589,8 @@
             <div id="notes-mono" data-project-notes="mono" hidden class="mt-3 pt-3.5 border-t border-white/[0.06] space-y-2.5 text-sm text-zinc-400 leading-relaxed"></div>
           </article>
 
-          <!-- 5. Kaggle Runner -->
-          <article class="project-card px-4 sm:px-6 py-4 sm:py-5 hover:bg-zinc-950/50 transition-colors" data-categories="systems,ai" data-project="kaggle-automation">
+          <!-- 7. Kaggle Runner -->
+          <article class="project-card px-4 sm:px-6 py-4 sm:py-5 hover:bg-zinc-950/50 transition-colors" data-categories="systems,ai" data-project="kaggle-automation" data-extra="true">
             <div class="project-head flex flex-wrap items-start justify-between gap-3">
               <div class="flex items-center gap-3 min-w-0">
                 <div class="w-8 h-8 rounded-lg border border-white/[0.1] bg-zinc-900 grid place-items-center shrink-0 overflow-hidden">
@@ -547,55 +625,7 @@
             <div id="notes-kaggle-automation" data-project-notes="kaggle-automation" hidden class="mt-3 pt-3.5 border-t border-white/[0.06] space-y-2.5 text-sm text-zinc-400 leading-relaxed"></div>
           </article>
 
-          <!-- 6. Sivabharani Comments -->
-          <article class="project-card px-4 sm:px-6 py-4 sm:py-5 hover:bg-zinc-950/50 transition-colors" data-categories="ai,systems" data-project="sivabharani-comments" data-extra="true">
-            <div class="project-head flex flex-wrap items-start justify-between gap-3">
-              <div class="flex items-center gap-3 min-w-0">
-                <div class="w-8 h-8 rounded-lg border border-white/[0.1] bg-zinc-900 grid place-items-center shrink-0">
-                  <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" class="w-5 h-5 px-icon text-zinc-200" aria-hidden="true"><path d="M16 19H4v-2h12v2ZM4 17H2V7h2v10Zm14-8h2V7h2v10h-2v-2h-2v2h-2V7h2v2Zm-2-2H4V5h12v2Z"/></svg>
-                </div>
-                <div class="min-w-0">
-                  <div class="flex items-center gap-2">
-                    <h3 class="text-base font-medium tracking-[-0.01em] text-white">Sivabharani</h3>
-                    <span class="inline-flex items-center gap-1.5 font-mono text-xs text-zinc-400">
-                      <span class="w-1.5 h-1.5 rounded-full bg-[#fd91cc]" aria-hidden="true"></span>Live
-                    </span>
-                  </div>
-                </div>
-              </div>
-              <div class="text-left sm:text-right font-mono text-xs tabular-nums">
-                <span class="text-zinc-200">1.18M chunks</span>
-                <span class="text-zinc-400"> &middot; 15,155 hits</span>
-              </div>
-            </div>
-            <p class="project-summary mt-2 text-sm text-zinc-400 leading-relaxed max-w-prose">
-              27-key multi-threaded Groq pipeline (Qwen3.8-27B) across 1,400 Tamil tech videos (36,818 65s windows), indexed in Meilisearch so you can jump straight to commenter timestamp mentions.
-            </p>
-            <img src="./images/sivabharani-demo.webp" loading="lazy" decoding="async" width="1200" height="671" class="project-media" alt="Sivabharani search returning 48 timestamped mentions in 34ms via Meilisearch" />
-            <div class="project-actions mt-2.5 flex flex-wrap items-center justify-between gap-2">
-              <div class="flex flex-wrap items-center gap-4 text-xs text-zinc-400">
-                <a href="https://barryallen16.github.io/sivabharani-comments" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 text-zinc-300 hover:text-white min-h-[44px]">
-                  <span>Search</span>
-                  <svg class="w-4 h-4 px-icon text-zinc-400 group-hover:text-[#fd91cc] transition-colors" aria-hidden="true"><use href="#px-ext"></use></svg>
-                </a>
-                <a href="https://github.com/barryallen16/sivabharani-comments" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 hover:text-white min-h-[44px]">
-                  <span>Source</span>
-                  <svg class="w-4 h-4 px-icon text-zinc-400 group-hover:text-[#fd91cc] transition-colors" aria-hidden="true"><use href="#px-ext"></use></svg>
-                </a>
-                <a href="https://huggingface.co/datasets/barryallen16/sivabharani_comments" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 hover:text-white min-h-[44px]">
-                  <span>Dataset</span>
-                  <svg class="w-4 h-4 px-icon text-zinc-400 group-hover:text-[#fd91cc] transition-colors" aria-hidden="true"><use href="#px-ext"></use></svg>
-                </a>
-              </div>
-              <button type="button" data-toggle-project="sivabharani-comments" aria-expanded="false" aria-controls="notes-sivabharani-comments" class="group inline-flex items-center gap-1.5 text-xs font-mono text-zinc-300 hover:text-[#fd91cc] px-2 py-1 min-h-[44px] cursor-pointer">
-                <span>Notes</span>
-                <svg class="w-4 h-4 px-icon text-zinc-400 group-hover:text-[#fd91cc] transition-transform duration-150" data-chevron aria-hidden="true"><use href="#px-chevron-down"></use></svg>
-              </button>
-            </div>
-            <div id="notes-sivabharani-comments" data-project-notes="sivabharani-comments" hidden class="mt-3 pt-3.5 border-t border-white/[0.06] space-y-2.5 text-sm text-zinc-400 leading-relaxed"></div>
-          </article>
-
-          <!-- 7. Txt -->
+          <!-- 8. Txt -->
           <article class="project-card px-4 sm:px-6 py-4 sm:py-5 hover:bg-zinc-950/50 transition-colors" data-categories="systems,apps" data-project="txt" data-extra="true">
             <div class="project-head flex flex-wrap items-start justify-between gap-3">
               <div class="flex items-center gap-3 min-w-0">
@@ -645,7 +675,7 @@
             <div id="notes-txt" data-project-notes="txt" hidden class="mt-3 pt-3.5 border-t border-white/[0.06] space-y-2.5 text-sm text-zinc-400 leading-relaxed"></div>
           </article>
 
-          <!-- 8. Resume Skill -->
+          <!-- 9. Resume Skill -->
           <article class="project-card px-4 sm:px-6 py-4 sm:py-5 hover:bg-zinc-950/50 transition-colors" data-categories="ai,agents" data-project="resume-builder-skill" data-extra="true">
             <div class="flex flex-wrap items-start justify-between gap-3">
               <div class="flex items-center gap-3 min-w-0">
@@ -680,42 +710,52 @@
             <div id="notes-resume-builder-skill" data-project-notes="resume-builder-skill" hidden class="mt-3 pt-3.5 border-t border-white/[0.06] space-y-2.5 text-sm text-zinc-400 leading-relaxed"></div>
           </article>
 
-          <!-- 9. Clerk -->
-          <article class="project-card px-4 sm:px-6 py-4 sm:py-5 hover:bg-zinc-950/50 transition-colors" data-categories="ai,agents" data-project="hr-rag-agent" data-extra="true">
-            <div class="flex flex-wrap items-start justify-between gap-3">
+          <!-- 10. Sivabharani Comments -->
+          <article class="project-card px-4 sm:px-6 py-4 sm:py-5 hover:bg-zinc-950/50 transition-colors" data-categories="ai,systems" data-project="sivabharani-comments" data-extra="true">
+            <div class="project-head flex flex-wrap items-start justify-between gap-3">
               <div class="flex items-center gap-3 min-w-0">
-                <div class="w-8 h-8 rounded-lg border border-white/[0.1] bg-zinc-900 grid place-items-center shrink-0 overflow-hidden">
-                  <img src="./images/hr-rag-logo.svg" loading="lazy" alt="" width="20" height="20" class="w-5 h-5 object-contain" />
+                <div class="w-8 h-8 rounded-lg border border-white/[0.1] bg-zinc-900 grid place-items-center shrink-0">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" class="w-5 h-5 px-icon text-zinc-200" aria-hidden="true"><path d="M16 19H4v-2h12v2ZM4 17H2V7h2v10Zm14-8h2V7h2v10h-2v-2h-2v2h-2V7h2v2Zm-2-2H4V5h12v2Z"/></svg>
                 </div>
-                <div class="flex items-center gap-2">
-                  <h3 class="text-base font-medium tracking-[-0.01em] text-white">Clerk</h3>
-                  <span class="font-mono text-xs text-zinc-400">OSS</span>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2">
+                    <h3 class="text-base font-medium tracking-[-0.01em] text-white">Sivabharani</h3>
+                    <span class="inline-flex items-center gap-1.5 font-mono text-xs text-zinc-400">
+                      <span class="w-1.5 h-1.5 rounded-full bg-[#fd91cc]" aria-hidden="true"></span>Live
+                    </span>
+                  </div>
                 </div>
               </div>
               <div class="text-left sm:text-right font-mono text-xs tabular-nums">
-                <span class="text-zinc-200">10/10 retrieval</span>
-                <span class="text-zinc-400"> &middot; 13/14 accuracy</span>
+                <span class="text-zinc-200">1.18M chunks</span>
+                <span class="text-zinc-400"> &middot; 15,155 hits</span>
               </div>
             </div>
-            <p class="mt-2 text-sm text-zinc-400 leading-relaxed max-w-prose">
-              Local HR agent searching 27 ChromaDB policy chunks and booking SQLite leave via typed JSON schemas on offline SLMs (lfm3-1.7b), with a 19-test pytest CI suite.
+            <p class="project-summary mt-2 text-sm text-zinc-400 leading-relaxed max-w-prose">
+              27-key multi-threaded Groq pipeline (Qwen3.8-27B) across 1,400 Tamil tech videos (36,818 65s windows), indexed in Meilisearch so you can jump straight to commenter timestamp mentions.
             </p>
-            <video autoplay loop muted playsinline preload="metadata" poster="./images/clerk-demo.webp" width="1000" height="514" class="project-media" aria-hidden="true">
-              <source src="./images/clerk-demo.mp4" type="video/mp4" />
-            </video>
-            <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2">
+            <img src="./images/sivabharani-demo.webp" loading="lazy" decoding="async" width="1200" height="671" class="project-media" alt="Sivabharani search returning 48 timestamped mentions in 34ms via Meilisearch" />
+            <div class="project-actions mt-2.5 flex flex-wrap items-center justify-between gap-2">
               <div class="flex flex-wrap items-center gap-4 text-xs text-zinc-400">
-                <a href="https://github.com/barryallen16/clerk" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 hover:text-white min-h-[44px]">
+                <a href="https://barryallen16.github.io/sivabharani-comments" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 text-zinc-300 hover:text-white min-h-[44px]">
+                  <span>Search</span>
+                  <svg class="w-4 h-4 px-icon text-zinc-400 group-hover:text-[#fd91cc] transition-colors" aria-hidden="true"><use href="#px-ext"></use></svg>
+                </a>
+                <a href="https://github.com/barryallen16/sivabharani-comments" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 hover:text-white min-h-[44px]">
                   <span>Source</span>
                   <svg class="w-4 h-4 px-icon text-zinc-400 group-hover:text-[#fd91cc] transition-colors" aria-hidden="true"><use href="#px-ext"></use></svg>
                 </a>
+                <a href="https://huggingface.co/datasets/barryallen16/sivabharani_comments" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1 hover:text-white min-h-[44px]">
+                  <span>Dataset</span>
+                  <svg class="w-4 h-4 px-icon text-zinc-400 group-hover:text-[#fd91cc] transition-colors" aria-hidden="true"><use href="#px-ext"></use></svg>
+                </a>
               </div>
-              <button type="button" data-toggle-project="hr-rag-agent" aria-expanded="false" aria-controls="notes-hr-rag-agent" class="group inline-flex items-center gap-1.5 text-xs font-mono text-zinc-300 hover:text-[#fd91cc] px-2 py-1 min-h-[44px] cursor-pointer">
+              <button type="button" data-toggle-project="sivabharani-comments" aria-expanded="false" aria-controls="notes-sivabharani-comments" class="group inline-flex items-center gap-1.5 text-xs font-mono text-zinc-300 hover:text-[#fd91cc] px-2 py-1 min-h-[44px] cursor-pointer">
                 <span>Notes</span>
                 <svg class="w-4 h-4 px-icon text-zinc-400 group-hover:text-[#fd91cc] transition-transform duration-150" data-chevron aria-hidden="true"><use href="#px-chevron-down"></use></svg>
               </button>
             </div>
-            <div id="notes-hr-rag-agent" data-project-notes="hr-rag-agent" hidden class="mt-3 pt-3.5 border-t border-white/[0.06] space-y-2.5 text-sm text-zinc-400 leading-relaxed"></div>
+            <div id="notes-sivabharani-comments" data-project-notes="sivabharani-comments" hidden class="mt-3 pt-3.5 border-t border-white/[0.06] space-y-2.5 text-sm text-zinc-400 leading-relaxed"></div>
           </article>
 
         </div>
@@ -731,7 +771,7 @@
             aria-expanded="false"
             class="group inline-flex items-center gap-2 px-4 py-1.5 rounded-md border border-white/[0.1] bg-zinc-900/60 text-xs font-mono text-zinc-300 hover:border-[#fd91cc]/60 hover:text-white active:translate-y-px transition-colors min-h-[44px] cursor-pointer"
           >
-            <span data-more-label>View all 9 projects</span>
+            <span data-more-label>View all 10 projects</span>
             <svg class="w-4 h-4 px-icon text-zinc-400 group-hover:text-[#fd91cc] transition-colors" aria-hidden="true"><use href="#px-chevron-down"></use></svg>
           </button>
         </div>
@@ -749,11 +789,11 @@
           </div>
           <div class="px-4 sm:px-6 py-3.5 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-6">
             <span class="font-mono text-xs text-zinc-400 sm:w-44 shrink-0">02 ML &amp; inference</span>
-            <p class="text-sm text-zinc-300">PyTorch, Unsloth LoRA, Liquid d1-3B SSM, GGUF / llama.cpp, Cactus 4.1.4</p>
+            <p class="text-sm text-zinc-300">PyTorch, scikit-learn, Unsloth LoRA, Liquid d1-3B SSM, GGUF / llama.cpp, Cactus 4.1.4</p>
           </div>
           <div class="px-4 sm:px-6 py-3.5 flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-6">
             <span class="font-mono text-xs text-zinc-400 sm:w-44 shrink-0">03 Data &amp; product</span>
-            <p class="text-sm text-zinc-300">Python / FastAPI, AWS EC2, ChromaDB, Meilisearch, SQLite, React Native / Expo</p>
+            <p class="text-sm text-zinc-300">Python / FastAPI, LangGraph, MCP, ChromaDB, Next.js, TypeScript, Azure Container Apps, AWS EC2, SQLite</p>
           </div>
         </div>
       </section>
