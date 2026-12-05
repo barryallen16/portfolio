@@ -71,7 +71,7 @@ const PROJECTS = {
       "ZIP downloads stream directly through temp disk, Telegram pings at the 11-hour warning mark, and session auth uses HMAC-signed HttpOnly cookies.",
     ],
     receipts: [
-      "500+ production runs completed; 154 pytest unit tests and ruff CI checks.",
+      "500+ production runs completed; 170 pytest unit tests and ruff CI checks.",
       "Benchmarked Qwen3.8-27B speculative decoding on dual T4s via llama-server (8.11s essay TTFT; 0.5567 avg draft acceptance across round-2 prompts) before keeping standard decoding default.",
     ],
     stack: "Python · FastAPI · AWS EC2 · Docker · WebSockets · SQLite",
@@ -124,14 +124,14 @@ const PROJECTS = {
     title: "Clerk",
     status: "OSS",
     notes: [
-      "I built a local FastAPI HR agent that queries 27 ChromaDB entries (6 CSV policies and 21 handbook chunks) before calling typed SQLite leave tools on offline lfm3-1.7b via LM Studio or Ollama.",
-      "I added a LangGraph StateGraph workflow and an MCP stdio server sharing one intent and date guard (+13.78 ms mean overhead, 214.64 ms raw vs 235.29 ms LangGraph p50 across 25 runs, 0 extra tokens). Mismatched X-Employee-ID callers get a 403.",
+      "I built a local FastAPI HR agent that searches 21 Markdown handbook chunks in ChromaDB before calling typed SQLite leave tools on offline LFM3-1.7B via LM Studio or Ollama.",
+      "Its raw loop and LangGraph StateGraph share one intent, date, and impersonation guard (4.64s raw vs 4.65s LangGraph avg across 14 eval cases, identical 21,971 prompt tokens), alongside an MCP stdio server. Callers hit X-API-Key checks, /reset state restore, and 403 on mismatched X-Employee-ID headers.",
     ],
     receipts: [
-      "10/10 policy retrieval, 12/14 tool selection, and 13/14 answer accuracy on a 14-case eval harness.",
-      "23 passing pytest tests, ruff, mypy, and GitHub Actions CI.",
+      "14/14 tool selection and 14/14 answer and SQLite balance checks on the 14-case eval harness (Colab T4, temperature=0).",
+      "37 passing pytest tests, ruff in GitHub Actions CI, and mypy across 17 files.",
     ],
-    stack: "Python · FastAPI · LangGraph · MCP · ChromaDB · SQLite · lfm3-1.7b",
+    stack: "Python · FastAPI · LangGraph · MCP · ChromaDB · SQLite · LFM3-1.7B",
     extraLinks: [],
   },
   badpenny: {
