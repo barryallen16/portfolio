@@ -67,14 +67,14 @@ const PROJECTS = {
     title: "Kaggle Runner",
     status: "OSS",
     notes: [
-      "Long Kaggle training sweeps silently stall at the 12-hour wall or OOM when buffering multi-gigabyte archives in RAM. I built a Dockerized FastAPI control plane on AWS EC2 that shards sweeps with injected env bounds and streams kernel logs over WebSockets.",
-      "ZIP downloads stream directly through temp disk, Telegram pings at the 11-hour warning mark, and session auth uses HMAC-signed HttpOnly cookies.",
+      "Long Kaggle sweeps hit the two-session-per-account cap, stall at the 12-hour wall, or OOM when buffering multi-gigabyte archives in RAM. I built a FastAPI, Redis, and Celery control plane that checks account quotas under distributed locks, shards sweeps with injected env bounds, and streams kernel logs over WebSockets.",
+      "When REDIS_URL is set, a Celery worker with Beat monitors runs, reaps stale slots, and pulls outputs asynchronously (falling back to asyncio without Redis). ZIP downloads stream through temp disk, Telegram alerts 1 hour before the 12-hour cutoff, session auth uses HMAC-signed HttpOnly cookies, and two agent skills (port-to-kaggle and kaggle-runner) run sweeps from the CLI.",
     ],
     receipts: [
-      "500+ production runs completed; 170 pytest unit tests and ruff CI checks.",
-      "Benchmarked Qwen3.8-27B speculative decoding on dual T4s via llama-server (8.11s essay TTFT; 0.5567 avg draft acceptance across round-2 prompts) before keeping standard decoding default.",
+      "818 runs executed (1,548.6 GPU-hours across 17 Kaggle accounts, about 51.6 weeks of single-account quota).",
+      "177 pytest tests (172 unit/mocked + 5 Redis integration) and ruff lint checks in CI.",
     ],
-    stack: "Python · FastAPI · AWS EC2 · Docker · WebSockets · SQLite",
+    stack: "Python · FastAPI · Redis · Celery · Docker · WebSockets · SQLite",
     extraLinks: [],
   },
   "sivabharani-comments": {

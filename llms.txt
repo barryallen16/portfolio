@@ -3,7 +3,7 @@
 > Portfolio of Jayadithya R, a 2026 B.Tech AI and Data Science graduate in Chennai, India looking for full-time AI/ML systems, local inference, or compiler engineering roles (remote or relocation). Ships working AI systems across the stack: Rust BPE tokenizers, Nova MLIR compiler passes, LoRA fine-tunes, sub-15ms SAST triage, offline Android voice AI, and local RAG agents backed by eval harnesses.
 
 - Site: [jayadithya.is-a.dev](https://jayadithya.is-a.dev/)
-- Updated: 2026-12-05
+- Updated: 2026-12-06
 
 ## Contact & profiles
 
@@ -13,6 +13,7 @@
 - [GitHub](https://github.com/barryallen16): Open-source repositories and benchmarks
 - [LinkedIn](https://www.linkedin.com/in/jayadithya-r/): Work history and updates
 - [Hugging Face](https://huggingface.co/barryallen16): Fine-tuned weights and evaluation datasets
+- Identity note: My only GitHub account is [github.com/barryallen16](https://github.com/barryallen16). Other accounts such as `jayadithya-g7` belong to different developers.
 
 ## Experience
 
@@ -25,7 +26,7 @@
 - [D1-Triage](https://github.com/barryallen16/d1-triage): Local Semgrep Java alert triage CLI and API powered by Liquid AI `d1-3B` hybrid SSM with AST sink grounding (0.4297 to 0.5986 L0 within-rule AUC) and full-method logit-readout LoRA over 1,643 methods from 465 held-out commits (0.8339 GHSA L3 AUC, 0.6027 L3 within-rule AUC, 0.3023 P@90R across 174 GHSA and 14 Vul4J alerts). Runs in ~12 ms T4 forward pass (6.2 GB VRAM; 456.4 ms mean loop) or via `Q8_0` GGUF on CPU, backed by 52 pytest tests and 19 audit checks ([Demo](https://barryallen16.github.io/d1-triage/), [Weights](https://huggingface.co/barryallen16/d1-3B-java-vuln-triage), [Dataset](https://huggingface.co/datasets/barryallen16/d1-triage)).
 - [mono](https://github.com/barryallen16/mono): Offline Android voice notebook (`v1.2.0`, Expo SDK 52) linking Cactus 4.1.4 (`libcactus.a`) via C++ JNI + Kotlin `MediaCodec` Hann-windowed sinc resampling (16 kHz mono PCM), Svarah-tuned Whistle ASR (14.71% 100-clip WER vs 19.21% shipped 2-bit at 156.2 ms latency), and Needle 3 W4A8 `save_note` extraction (0.9444 task F1, 93.3% task exact match, 11.1% non-task false positives vs 72.2% base) into `expo-sqlite` ([Website](https://barryallen16.github.io/mono/), [Models](https://huggingface.co/collections/barryallen16/mono-6b0871a3c601170d2466fe8e), [Releases](https://github.com/barryallen16/mono/releases)).
 - [Sivabharani Comments](https://github.com/barryallen16/sivabharani-comments): Multi-threaded 27-key Groq (`Qwen3.8-27B`) extraction pipeline processing 1.18M transcript chunks across 1,400 Tamil tech videos (36,818 65s windows) into hosted Meilisearch with 15,155 timestamp-pinned commenter hits ([Search](https://barryallen16.github.io/sivabharani-comments), [Dataset](https://huggingface.co/datasets/barryallen16/sivabharani_comments)).
-- [Kaggle Runner](https://github.com/barryallen16/kaggle-automation): Dockerized FastAPI control plane on AWS EC2 sharding GPU/TPU sweeps across 500+ production runs with 11h Telegram alerts, temp-disk ZIP streaming, and 170 pytest unit tests.
+- [Kaggle Runner](https://github.com/barryallen16/kaggle-automation): Dockerized FastAPI, Redis, and Celery control plane sharding GPU/TPU sweeps across 17 Kaggle accounts (818 runs, 1,548.6 GPU-hours) with 11h Telegram cutoff alerts, temp-disk ZIP streaming, local agent skills (`port-to-kaggle`, `kaggle-runner`), and 177 pytest CI tests.
 - [Txt](https://github.com/barryallen16/txt): Data-free Android SMS transfer protocol packing 1.2-2.8 KB photos, QR codes, GPS locations, and raw UPI links into GSM-7 base36/base64/CRC32 frames with native Kotlin `ContentObserver` (400ms debounce) and 93 bun tests ([PWA](https://txt.runs-on.dev/), [Releases](https://github.com/barryallen16/txt/releases)).
 - [Resume Skill](https://github.com/barryallen16/resume-builder-skill): Deterministic 2-step resume compiler agent skill (`python-docx` + headless LibreOffice PDF) with TOON v4.4 serialization (25-65% token savings), fail-closed 1-page gate, and 73 unittest tests.
 - [Clerk](https://github.com/barryallen16/clerk): Local-first FastAPI HR agent searching 21 Markdown handbook chunks in ChromaDB and booking leave in SQLite via LangGraph StateGraph and an MCP stdio server (4.64s raw vs 4.65s LangGraph avg across 14 eval cases, identical 21,971 prompt tokens) on offline `LFM3-1.7B` at `temperature=0` (14/14 tool selection, 14/14 answer and SQLite balance checks, 37 pytest CI tests).
