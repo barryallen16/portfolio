@@ -124,12 +124,14 @@ const PROJECTS = {
     title: "Clerk",
     status: "OSS",
     notes: [
-      "I built a local FastAPI HR agent that searches 21 Markdown handbook chunks in ChromaDB before calling typed SQLite leave tools on offline LFM3-1.7B via LM Studio or Ollama.",
-      "Its raw loop and LangGraph StateGraph share one intent, date, and impersonation guard (4.64s raw vs 4.65s LangGraph avg across 14 eval cases, identical 21,971 prompt tokens), alongside an MCP stdio server. Callers hit X-API-Key checks, /reset state restore, and 403 on mismatched X-Employee-ID headers.",
+      "I built a local FastAPI HR agent for offline LFM3-1.7B via LM Studio or Ollama. It searches active Markdown sections in ChromaDB, filters out archived policy versions, and wraps retrieved text in untrusted <policy_data> tags before answering.",
+      "The raw loop and LangGraph StateGraph share one validator and guard layer. Relative dates resolve from today's date, impersonation and replay attempts fail closed, and leave writes wait until the user confirms the weekday and YYYY-MM-DD date.",
+      "Average eval latency was 7.10s on LangGraph and 8.78s on the raw loop (the raw run includes first-query cold start). It also exposes both tools over stdio via MCP, checks X-API-Key headers, and returns 403 on mismatched X-Employee-ID headers.",
     ],
     receipts: [
-      "14/14 tool selection and 14/14 answer and SQLite balance checks on the 14-case eval harness (Colab T4, temperature=0).",
-      "37 passing pytest tests, ruff in GitHub Actions CI, and mypy across 17 files.",
+      "21/21 tool selection, 21/21 answer and SQLite balance checks, and 13/13 retrieval hit@3 at temperature=0 on a Colab T4.",
+      "Passed prompt-injection canary, archived version-conflict, impersonation, and month-rollover date checks.",
+      "53 passing pytest tests, ruff in GitHub Actions CI, and mypy.",
     ],
     stack: "Python · FastAPI · LangGraph · MCP · ChromaDB · SQLite · LFM3-1.7B",
     extraLinks: [],

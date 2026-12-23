@@ -3,7 +3,7 @@
 > Portfolio of Jayadithya R, a 2026 B.Tech AI and Data Science graduate in Chennai, India looking for full-time AI/ML systems, local inference, or compiler engineering roles (remote or relocation). Ships working AI systems across the stack: Rust BPE tokenizers, Nova MLIR compiler passes, LoRA fine-tunes, sub-15ms SAST triage, offline Android voice AI, and local RAG agents backed by eval harnesses.
 
 - Site: [jayadithya.is-a.dev](https://jayadithya.is-a.dev/)
-- Updated: 2026-12-06
+- Updated: 2026-12-23
 
 ## Contact & profiles
 
@@ -29,7 +29,7 @@
 - [Kaggle Runner](https://github.com/barryallen16/kaggle-automation): Dockerized FastAPI, Redis, and Celery control plane sharding GPU/TPU sweeps across 17 Kaggle accounts (818 runs, 1,548.6 GPU-hours) with 11h Telegram cutoff alerts, temp-disk ZIP streaming, local agent skills (`port-to-kaggle`, `kaggle-runner`), and 177 pytest CI tests.
 - [Txt](https://github.com/barryallen16/txt): Data-free Android SMS transfer protocol packing 1.2-2.8 KB photos, QR codes, GPS locations, and raw UPI links into GSM-7 base36/base64/CRC32 frames with native Kotlin `ContentObserver` (400ms debounce) and 93 bun tests ([PWA](https://txt.runs-on.dev/), [Releases](https://github.com/barryallen16/txt/releases)).
 - [Resume Skill](https://github.com/barryallen16/resume-builder-skill): Deterministic 2-step resume compiler agent skill (`python-docx` + headless LibreOffice PDF) with TOON v4.4 serialization (25-65% token savings), fail-closed 1-page gate, and 73 unittest tests.
-- [Clerk](https://github.com/barryallen16/clerk): Local-first FastAPI HR agent searching 21 Markdown handbook chunks in ChromaDB and booking leave in SQLite via LangGraph StateGraph and an MCP stdio server (4.64s raw vs 4.65s LangGraph avg across 14 eval cases, identical 21,971 prompt tokens) on offline `LFM3-1.7B` at `temperature=0` (14/14 tool selection, 14/14 answer and SQLite balance checks, 37 pytest CI tests).
+- [Clerk](https://github.com/barryallen16/clerk): Local FastAPI HR agent running offline on `LFM3-1.7B`. Searches active Markdown handbook sections in ChromaDB (filters archived versions, wraps text in `<policy_data>`) and asks users to confirm the weekday and date before booking leave in SQLite. Shares one validator across a raw loop and LangGraph StateGraph (7.10s LangGraph vs 8.78s raw avg across 21 cases), with an MCP stdio server, 21/21 tool and answer checks, 13/13 retrieval hit@3, and 53 pytest CI tests.
 - [Badpenny](https://github.com/barryallen16/badpenny): Unsupervised DBSCAN fraud detection on 1.48M BankSim transactions (0.8290 AUC, 0.6732 F1 across 5-fold CV), exported from an 81.2 MB cuML pickle to a 7.94 MB CPU bundle served on Azure Container Apps via FastAPI + `cKDTree` (1.774 ms p50, 546.0 req/s) with a Next.js workbench and 38 pytest CI tests ([Workbench](https://barryallen16.github.io/badpenny/)).
 
 ## Publications & education
