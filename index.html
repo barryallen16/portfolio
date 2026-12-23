@@ -128,7 +128,7 @@
             id="cmd-trigger"
             type="button"
             aria-label="Open command palette"
-            class="group inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-white/[0.1] bg-zinc-900/70 text-xs font-mono text-zinc-400 hover:border-[#fd91cc]/60 hover:text-white active:translate-y-px transition-colors min-h-[44px] cursor-pointer"
+            class="group inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-white/[0.1] bg-zinc-900/70 text-xs font-mono text-zinc-400 hover:border-[#fd91cc]/60 hover:text-white press transition-colors min-h-[44px] cursor-pointer"
           >
             <svg class="w-4 h-4 px-icon text-zinc-400 group-hover:text-[#fd91cc] transition-colors" aria-hidden="true"><use href="#px-terminal"></use></svg>
             <span>⌘K</span>
@@ -178,7 +178,7 @@
           <div class="mt-5 flex flex-wrap items-center gap-2.5">
             <a
               href="mailto:rjayadithya11@gmail.com"
-              class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-[#fd91cc] text-[#09090b] text-sm font-semibold tracking-tight hover:bg-white active:translate-y-px transition-colors min-h-[44px]"
+              class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-[#fd91cc] text-[#09090b] text-sm font-semibold tracking-tight hover:bg-white press transition-colors min-h-[44px]"
             >
               <svg class="w-4 h-4 px-icon shrink-0" aria-hidden="true"><use href="#px-mail"></use></svg>
               <span>Send email</span>
@@ -187,7 +187,7 @@
               id="copy-email-btn"
               type="button"
               aria-label="Copy email address"
-              class="inline-flex items-center justify-center gap-2 min-w-[132px] px-3.5 py-2 rounded-lg border border-white/[0.12] bg-zinc-900 text-sm font-medium text-zinc-200 hover:border-[#fd91cc]/70 hover:text-white active:translate-y-px transition-colors min-h-[44px] cursor-pointer"
+              class="inline-flex items-center justify-center gap-2 min-w-[132px] px-3.5 py-2 rounded-lg border border-white/[0.12] bg-zinc-900 text-sm font-medium text-zinc-200 hover:border-[#fd91cc]/70 hover:text-white press transition-colors min-h-[44px] cursor-pointer"
             >
               <svg class="w-4 h-4 px-icon shrink-0 text-zinc-400" aria-hidden="true"><use href="#px-copy"></use></svg>
               <span data-copy-label>Copy email</span>
@@ -195,7 +195,7 @@
             <span id="copy-status" class="sr-only" aria-live="polite"></span>
             <a
               href="./resume/"
-              class="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg border border-white/[0.12] bg-zinc-900 text-sm font-medium text-zinc-200 hover:border-[#fd91cc]/70 hover:text-white active:translate-y-px transition-colors min-h-[44px]"
+              class="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg border border-white/[0.12] bg-zinc-900 text-sm font-medium text-zinc-200 hover:border-[#fd91cc]/70 hover:text-white press transition-colors min-h-[44px]"
             >
               <svg class="w-4 h-4 px-icon shrink-0 text-zinc-400" aria-hidden="true"><use href="#px-file"></use></svg>
               <span>Résumé</span>
@@ -291,16 +291,16 @@
         <div class="p-4 sm:px-6 border-b border-white/[0.08] bg-zinc-950/60 flex flex-wrap items-center justify-between gap-2">
           <h2 class="text-lg font-semibold tracking-[-0.02em] text-white">Projects</h2>
           <div class="flex flex-wrap gap-1.5" id="filter-buttons" role="group" aria-label="Filter projects by domain">
-            <button data-filter="all" aria-pressed="true" class="filter-btn is-active px-3 py-1 rounded-md border border-[#fd91cc]/60 bg-zinc-900 text-xs font-medium text-white active:translate-y-px min-h-[44px] cursor-pointer">
+            <button data-filter="all" aria-pressed="true" class="filter-btn is-active px-3 py-1 rounded-md border border-[#fd91cc]/60 bg-zinc-900 text-xs font-medium text-white press min-h-[44px] cursor-pointer">
               All <span class="font-mono text-zinc-400">(10)</span>
             </button>
-            <button data-filter="ai" aria-pressed="false" class="filter-btn px-3 py-1 rounded-md border border-white/[0.08] bg-transparent text-xs font-medium text-zinc-300 hover:text-white active:translate-y-px min-h-[44px] cursor-pointer">
+            <button data-filter="ai" aria-pressed="false" class="filter-btn px-3 py-1 rounded-md border border-white/[0.08] bg-transparent text-xs font-medium text-zinc-300 hover:text-white press min-h-[44px] cursor-pointer">
               AI/ML <span class="font-mono text-zinc-400">(9)</span>
             </button>
-            <button data-filter="systems" aria-pressed="false" class="filter-btn px-3 py-1 rounded-md border border-white/[0.08] bg-transparent text-xs font-medium text-zinc-300 hover:text-white active:translate-y-px min-h-[44px] cursor-pointer">
+            <button data-filter="systems" aria-pressed="false" class="filter-btn px-3 py-1 rounded-md border border-white/[0.08] bg-transparent text-xs font-medium text-zinc-300 hover:text-white press min-h-[44px] cursor-pointer">
               Systems <span class="font-mono text-zinc-400">(6)</span>
             </button>
-            <button data-filter="apps,agents" aria-pressed="false" class="filter-btn px-3 py-1 rounded-md border border-white/[0.08] bg-transparent text-xs font-medium text-zinc-300 hover:text-white active:translate-y-px min-h-[44px] cursor-pointer">
+            <button data-filter="apps,agents" aria-pressed="false" class="filter-btn px-3 py-1 rounded-md border border-white/[0.08] bg-transparent text-xs font-medium text-zinc-300 hover:text-white press min-h-[44px] cursor-pointer">
               Apps &amp; agents <span class="font-mono text-zinc-400">(5)</span>
             </button>
           </div>
@@ -772,7 +772,7 @@
             id="show-more-projects"
             type="button"
             aria-expanded="false"
-            class="group inline-flex items-center gap-2 px-4 py-1.5 rounded-md border border-white/[0.1] bg-zinc-900/60 text-xs font-mono text-zinc-300 hover:border-[#fd91cc]/60 hover:text-white active:translate-y-px transition-colors min-h-[44px] cursor-pointer"
+            class="group inline-flex items-center gap-2 px-4 py-1.5 rounded-md border border-white/[0.1] bg-zinc-900/60 text-xs font-mono text-zinc-300 hover:border-[#fd91cc]/60 hover:text-white press transition-colors min-h-[44px] cursor-pointer"
           >
             <span data-more-label>View all 10 projects</span>
             <svg class="w-4 h-4 px-icon text-zinc-400 group-hover:text-[#fd91cc] transition-colors" aria-hidden="true"><use href="#px-chevron-down"></use></svg>
@@ -821,7 +821,7 @@
                 <div id="gh-grid" class="grid grid-flow-col grid-rows-7 auto-cols-fr gap-[3px]" role="group" aria-label="GitHub contribution heatmap for barryallen16 over the last year"></div>
               </div>
             </div>
-            <div id="gh-tooltip" role="tooltip" aria-hidden="true" class="pointer-events-none absolute left-0 top-0 z-30 w-max max-w-xs rounded-md bg-white px-2.5 py-1 font-mono text-xs font-medium text-[#09090b] shadow-lg opacity-0 will-change-transform">
+            <div id="gh-tooltip" role="tooltip" aria-hidden="true" class="pointer-events-none absolute left-0 top-0 z-30 w-max max-w-xs rounded-md bg-white px-2.5 py-1 font-mono text-xs font-medium text-[#09090b] shadow-lg opacity-0">
               <span data-tip-text></span>
               <span data-tip-arrow aria-hidden="true" class="absolute size-1.5 rotate-45 bg-white"></span>
             </div>
@@ -872,11 +872,11 @@
             Looking for full-time AI/ML systems, inference, or compiler engineering roles. I reply to email within a day.
           </p>
           <div class="mt-4 flex flex-wrap items-center gap-2.5">
-            <a href="mailto:rjayadithya11@gmail.com" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg border border-white/[0.14] bg-zinc-900 text-zinc-100 text-sm font-medium hover:border-[#fd91cc]/70 hover:text-white active:translate-y-px transition-colors min-h-[44px]">
+            <a href="mailto:rjayadithya11@gmail.com" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg border border-white/[0.14] bg-zinc-900 text-zinc-100 text-sm font-medium hover:border-[#fd91cc]/70 hover:text-white press transition-colors min-h-[44px]">
               <svg class="w-4 h-4 px-icon text-[#fd91cc] shrink-0" aria-hidden="true"><use href="#px-mail"></use></svg>
               <span>rjayadithya11@gmail.com</span>
             </a>
-            <a href="./resume/" class="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg border border-white/[0.12] bg-zinc-900 text-sm font-medium text-zinc-200 hover:border-[#fd91cc]/70 active:translate-y-px transition-colors min-h-[44px]">
+            <a href="./resume/" class="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg border border-white/[0.12] bg-zinc-900 text-sm font-medium text-zinc-200 hover:border-[#fd91cc]/70 press transition-colors min-h-[44px]">
               <svg class="w-4 h-4 px-icon shrink-0 text-zinc-400" aria-hidden="true"><use href="#px-file"></use></svg>
               <span>Résumé</span>
             </a>
